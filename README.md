@@ -1,2 +1,1 @@
-# Product-Management-Case-Study
-Reviving Cetaphil's Position in India's Barrier Repair Serum Category
+Product strategy case study (PPTX): repositioning Cetaphil in India's barrier-repair serum category — market analysis, competitive positioning, and go-to-market recommendations.
